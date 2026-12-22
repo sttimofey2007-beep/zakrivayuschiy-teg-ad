@@ -193,14 +193,30 @@
   width: 100%;
   text-transform: uppercase;
 }
-.filter_start { filter: grayscale(0.35); }
-.filter_first { filter: saturate(1.7); }
-.filter_doubt { filter: sepia(0.7); }
-.filter_practice { filter: brightness(1.15); }
-.filter_support { filter: contrast(1.35); }
-.filter_challenge { filter: hue-rotate(35deg); }
-.filter_progress { filter: saturate(0.7) contrast(1.15); }
-.filter_finish { filter: none; }
+.filter_start {
+  filter: grayscale(0.35);
+}
+.filter_first {
+  filter: saturate(1.7);
+}
+.filter_doubt {
+  filter: sepia(0.7);
+}
+.filter_practice {
+  filter: brightness(1.15);
+}
+.filter_support {
+  filter: contrast(1.35);
+}
+.filter_challenge {
+  filter: hue-rotate(35deg);
+}
+.filter_progress {
+  filter: saturate(0.7) contrast(1.15);
+}
+.filter_finish {
+  filter: none;
+}
 @media (width <= 375px) {
   .save-button {
     flex-direction: column;
