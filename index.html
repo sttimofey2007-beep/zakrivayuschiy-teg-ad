@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
     <title>Закрывающий тег</title>
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
@@ -11,8 +12,135 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <span class="header__logo" aria-hidden="true">&lt;/HTML&gt;</span>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="content content-width">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__image-container">
+          <span class="card__label">старт</span>
+          <img class="card__image filter_start" src="./images/scene-1.svg" alt="Пиксельный пейзаж с солнцем, горами и дорогой" loading="lazy" />
+        </div>
+        <div class="card__content">
+          <div class="card__text"><p>В начале курса важно познакомиться с инструментами и разобраться в том, как устроена разработка. Первый шаг помогает превратить неизвестную задачу в понятную последовательность действий.</p><p>Каждый этап оставляет полезный опыт для следующей задачи.</p></div>
+          <div class="card__buttons">
+            <button type="button" class="card__icon-button" aria-label="Поставить отметку Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M7 6H14V9H17V12H20V9H23V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H7Z M9 10V17H12V20H15V23H18V26H21V23H24V20H27V17H30V10H24V13H21V16H18V13H15V10Z" fill-rule="evenodd"/><path class="main-body" d="M9 10H15V13H18V16H21V13H24V10H30V17H27V20H24V23H21V26H18V23H15V20H12V17H9Z"/><path class="core" d="M15 13H18V16H21V13H24V19H21V23H18V19H15Z"/></g><path class="sparks" d="M18 0H21V3H18ZM0 13H3V16H0ZM36 13H39V16H36ZM5 28H8V31H5ZM31 28H34V31H31ZM18 33H21V36H18Z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="card__image-container">
+          <span class="card__label">основа</span>
+          <img class="card__image filter_first" src="./images/scene-2.svg" alt="Пиксельный пейзаж с солнцем, горами и дорогой" loading="lazy" />
+        </div>
+        <div class="card__content">
+          <div class="card__text"><p>Первый макет — возможность познакомиться с HTML и CSS, увидеть, как обычная разметка превращается в страницу.</p><p>Каждый этап оставляет полезный опыт для следующей задачи.</p></div>
+          <div class="card__buttons">
+            <button type="button" class="card__icon-button" aria-label="Поставить отметку Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M7 6H14V9H17V12H20V9H23V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H7Z M9 10V17H12V20H15V23H18V26H21V23H24V20H27V17H30V10H24V13H21V16H18V13H15V10Z" fill-rule="evenodd"/><path class="main-body" d="M9 10H15V13H18V16H21V13H24V10H30V17H27V20H24V23H21V26H18V23H15V20H12V17H9Z"/><path class="core" d="M15 13H18V16H21V13H24V19H21V23H18V19H15Z"/></g><path class="sparks" d="M18 0H21V3H18ZM0 13H3V16H0ZM36 13H39V16H36ZM5 28H8V31H5ZM31 28H34V31H31ZM18 33H21V36H18Z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="card__image-container">
+          <span class="card__label">попытка</span>
+          <img class="card__image filter_doubt" src="./images/scene-3.svg" alt="Пиксельный пейзаж с солнцем, горами и дорогой" loading="lazy" />
+        </div>
+        <div class="card__content">
+          <div class="card__text"><p>Ошибки — естественная часть разработки. Небольшие эксперименты помогают понять, почему код работает так, а не иначе.</p><p>Каждый этап оставляет полезный опыт для следующей задачи.</p></div>
+          <div class="card__buttons">
+            <button type="button" class="card__icon-button" aria-label="Поставить отметку Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M7 6H14V9H17V12H20V9H23V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H7Z M9 10V17H12V20H15V23H18V26H21V23H24V20H27V17H30V10H24V13H21V16H18V13H15V10Z" fill-rule="evenodd"/><path class="main-body" d="M9 10H15V13H18V16H21V13H24V10H30V17H27V20H24V23H21V26H18V23H15V20H12V17H9Z"/><path class="core" d="M15 13H18V16H21V13H24V19H21V23H18V19H15Z"/></g><path class="sparks" d="M18 0H21V3H18ZM0 13H3V16H0ZM36 13H39V16H36ZM5 28H8V31H5ZM31 28H34V31H31ZM18 33H21V36H18Z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="card__image-container">
+          <span class="card__label">детали</span>
+          <img class="card__image filter_practice" src="./images/scene-4.svg" alt="Пиксельный пейзаж с солнцем, горами и дорогой" loading="lazy" />
+        </div>
+        <div class="card__content">
+          <div class="card__text"><p>Точные отступы, шрифты и порядок элементов важны, но не менее важно сохранить понятную структуру.</p><p>Каждый этап оставляет полезный опыт для следующей задачи.</p></div>
+          <div class="card__buttons">
+            <button type="button" class="card__icon-button" aria-label="Поставить отметку Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M7 6H14V9H17V12H20V9H23V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H7Z M9 10V17H12V20H15V23H18V26H21V23H24V20H27V17H30V10H24V13H21V16H18V13H15V10Z" fill-rule="evenodd"/><path class="main-body" d="M9 10H15V13H18V16H21V13H24V10H30V17H27V20H24V23H21V26H18V23H15V20H12V17H9Z"/><path class="core" d="M15 13H18V16H21V13H24V19H21V23H18V19H15Z"/></g><path class="sparks" d="M18 0H21V3H18ZM0 13H3V16H0ZM36 13H39V16H36ZM5 28H8V31H5ZM31 28H34V31H31ZM18 33H21V36H18Z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="card__image-container">
+          <span class="card__label">поддержка</span>
+          <img class="card__image filter_support" src="./images/scene-5.svg" alt="Пиксельный пейзаж с солнцем, горами и дорогой" loading="lazy" />
+        </div>
+        <div class="card__content">
+          <div class="card__text"><p>Обратная связь даёт возможность посмотреть на задачу с другой стороны и найти то, что раньше оставалось незаметным.</p><p>Каждый этап оставляет полезный опыт для следующей задачи.</p></div>
+          <div class="card__buttons">
+            <button type="button" class="card__icon-button" aria-label="Поставить отметку Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M7 6H14V9H17V12H20V9H23V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H7Z M9 10V17H12V20H15V23H18V26H21V23H24V20H27V17H30V10H24V13H21V16H18V13H15V10Z" fill-rule="evenodd"/><path class="main-body" d="M9 10H15V13H18V16H21V13H24V10H30V17H27V20H24V23H21V26H18V23H15V20H12V17H9Z"/><path class="core" d="M15 13H18V16H21V13H24V19H21V23H18V19H15Z"/></g><path class="sparks" d="M18 0H21V3H18ZM0 13H3V16H0ZM36 13H39V16H36ZM5 28H8V31H5ZM31 28H34V31H31ZM18 33H21V36H18Z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="card__image-container">
+          <span class="card__label">поиск</span>
+          <img class="card__image filter_challenge" src="./images/scene-6.svg" alt="Пиксельный пейзаж с солнцем, горами и дорогой" loading="lazy" />
+        </div>
+        <div class="card__content">
+          <div class="card__text"><p>Сложные задачи полезно разделять на простые составляющие. Тогда каждый следующий шаг становится яснее.</p><p>Каждый этап оставляет полезный опыт для следующей задачи.</p></div>
+          <div class="card__buttons">
+            <button type="button" class="card__icon-button" aria-label="Поставить отметку Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M7 6H14V9H17V12H20V9H23V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H7Z M9 10V17H12V20H15V23H18V26H21V23H24V20H27V17H30V10H24V13H21V16H18V13H15V10Z" fill-rule="evenodd"/><path class="main-body" d="M9 10H15V13H18V16H21V13H24V10H30V17H27V20H24V23H21V26H18V23H15V20H12V17H9Z"/><path class="core" d="M15 13H18V16H21V13H24V19H21V23H18V19H15Z"/></g><path class="sparks" d="M18 0H21V3H18ZM0 13H3V16H0ZM36 13H39V16H36ZM5 28H8V31H5ZM31 28H34V31H31ZM18 33H21V36H18Z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__image-container">
+          <span class="card__label">движение</span>
+          <img class="card__image filter_progress" src="./images/scene-7.svg" alt="Пиксельный пейзаж с солнцем, горами и дорогой" loading="lazy" />
+        </div>
+        <div class="card__content">
+          <div class="card__text"><p>Перерыв и возвращение к задаче позволяют взглянуть на проблему свежим взглядом.</p><p>Каждый этап оставляет полезный опыт для следующей задачи.</p></div>
+          <div class="card__buttons">
+            <button type="button" class="card__icon-button" aria-label="Поставить отметку Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M7 6H14V9H17V12H20V9H23V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H7Z M9 10V17H12V20H15V23H18V26H21V23H24V20H27V17H30V10H24V13H21V16H18V13H15V10Z" fill-rule="evenodd"/><path class="main-body" d="M9 10H15V13H18V16H21V13H24V10H30V17H27V20H24V23H21V26H18V23H15V20H12V17H9Z"/><path class="core" d="M15 13H18V16H21V13H24V19H21V23H18V19H15Z"/></g><path class="sparks" d="M18 0H21V3H18ZM0 13H3V16H0ZM36 13H39V16H36ZM5 28H8V31H5ZM31 28H34V31H31ZM18 33H21V36H18Z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="card__image-container">
+          <span class="card__label">финиш</span>
+          <img class="card__image filter_finish" src="./images/scene-8.svg" alt="Пиксельный пейзаж с солнцем, горами и дорогой" loading="lazy" />
+        </div>
+        <div class="card__content">
+          <div class="card__text"><p>Пройденные этапы складываются в набор инструментов, которые пригодятся в следующих проектах.</p><p>Каждый этап оставляет полезный опыт для следующей задачи.</p></div>
+          <div class="card__buttons">
+            <button type="button" class="card__icon-button" aria-label="Поставить отметку Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M7 6H14V9H17V12H20V9H23V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H7Z M9 10V17H12V20H15V23H18V26H21V23H24V20H27V17H30V10H24V13H21V16H18V13H15V10Z" fill-rule="evenodd"/><path class="main-body" d="M9 10H15V13H18V16H21V13H24V10H30V17H27V20H24V23H21V26H18V23H15V20H12V17H9Z"/><path class="core" d="M15 13H18V16H21V13H24V19H21V23H18V19H15Z"/></g><path class="sparks" d="M18 0H21V3H18ZM0 13H3V16H0ZM36 13H39V16H36ZM5 28H8V31H5ZM31 28H34V31H31ZM18 33H21V36H18Z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <button class="button save-button" type="button" onclick="document.getElementById('save-dialog').showModal()">
+        <svg class="button__icon" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="save-dialog" id="save-dialog">
+      <svg class="save-dialog__icon" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+      <p>Вставьте дискету, чтобы продолжить</p>
+      <form class="save-dialog__form" method="dialog">
+        <button class="button save-dialog__button"><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
   </body>
 </html>
